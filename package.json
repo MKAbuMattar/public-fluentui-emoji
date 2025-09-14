@@ -1,0 +1,43 @@
+{
+  "name": "private-fluentui-emoji",
+  "version": "0.0.0",
+  "private": true,
+  "description": "",
+  "keywords": [],
+  "license": "MIT",
+  "author": {
+    "name": "Mohammad Abu Mattar",
+    "email": "mohammad.khaled@outlook.com",
+    "url": "https://mkabumattar.github.io/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MKAbuMattar/private-fluentui-emoji.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MKAbuMattar/private-fluentui-emoji/issues"
+  },
+  "homepage": "https://MKAbuMattar.github.io/private-fluentui-emoji",
+  "scripts": {
+    "fluentui-emoji:clean:clone": "rimraf fluentui-emoji",
+    "fluentui-emoji:clean:svg": "rimraf svg",
+    "fluentui-emoji:clone": "npm run fluentui-emoji:clean:clone && tsx src/git-clone.config.ts",
+    "fluentui-emoji:scraper": "npm run fluentui-emoji:clean:svg && tsx src/svg-scraper.script.ts",
+    "build": "npm run fluentui-emoji:clone && npm run fluentui-emoji:scraper && npm run fluentui-emoji:clean:clone",
+    "lint": "biome check .",
+    "lint:fix": "biome check --fix .",
+    "fmt": "biome format .",
+    "fmt:fix": "biome format --write ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.2.4",
+    "@types/fs-extra": "11.0.4",
+    "@types/node": "24.4.0",
+    "fs-extra": "11.3.1",
+    "recursive-directory": "1.2.3",
+    "rimraf": "6.0.1",
+    "tsx": "4.20.5",
+    "typescript": "5.9.2",
+    "walkdir": "0.4.1"
+  }
+}
