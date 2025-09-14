@@ -1,5 +1,5 @@
 {
-  "name": "private-fluentui-emoji",
+  "name": "public-fluentui-emoji",
   "version": "0.0.0",
   "private": true,
   "description": "",
@@ -12,12 +12,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/MKAbuMattar/private-fluentui-emoji.git"
+    "url": "https://github.com/MKAbuMattar/public-fluentui-emoji.git"
   },
   "bugs": {
-    "url": "https://github.com/MKAbuMattar/private-fluentui-emoji/issues"
+    "url": "https://github.com/MKAbuMattar/public-fluentui-emoji/issues"
   },
-  "homepage": "https://MKAbuMattar.github.io/private-fluentui-emoji",
+  "homepage": "https://MKAbuMattar.github.io/public-fluentui-emoji",
   "scripts": {
     "fluentui-emoji:clean:clone": "rimraf fluentui-emoji",
     "fluentui-emoji:clean:svg": "rimraf svg",
