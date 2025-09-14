@@ -21,9 +21,9 @@
   "scripts": {
     "fluentui-emoji:clean:clone": "rimraf fluentui-emoji",
     "fluentui-emoji:clean:svg": "rimraf svg",
-    "fluentui-emoji:clone": "npm run fluentui-emoji:clean:clone && tsx src/git-clone.config.ts",
-    "fluentui-emoji:scraper": "npm run fluentui-emoji:clean:svg && tsx src/svg-scraper.script.ts",
-    "build": "npm run fluentui-emoji:clone && npm run fluentui-emoji:scraper && npm run fluentui-emoji:clean:clone",
+    "fluentui-emoji:clone": "pnpm fluentui-emoji:clean:clone && tsx src/git-clone.config.ts",
+    "fluentui-emoji:scraper": "pnpm fluentui-emoji:clean:svg && tsx src/svg-scraper.script.ts",
+    "build": "pnpm fluentui-emoji:clone && pnpm fluentui-emoji:scraper && pnpm fluentui-emoji:clean:clone",
     "lint": "biome check .",
     "lint:fix": "biome check --fix .",
     "fmt": "biome format .",
